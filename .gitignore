@@ -1,0 +1,31 @@
+# Private chat history saved by beans.py
+history.json
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Raw experiment output (contains the model's reasoning text)
+results.jsonl
+retries_*.json
+audit.txt
+run.lock
+BEANS_results/
+
+# Local AI tool logs
+.claude-flow/
+.swarm/
+.claude/
