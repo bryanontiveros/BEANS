@@ -1,0 +1,14 @@
+BEANS v0.34 | Qwen3 4B | Original 2048 tokens, one retry up to 4096
+Only flagged replies are retried. Other original answers count unchanged.
+v0.33 did not record stop reasons. Original causes are unknown.
+fast: 30 flagged, 0 empty. By group: {'Instructions': 15, 'Python': 12, 'Logic': 1, 'Everyday': 2}
+think: 30 flagged, 30 empty. By group: {'Instructions': 15, 'Python': 13, 'Logic': 1, 'Everyday': 1}
+fast | finished 70 -> 95/100 | correct 69 -> 92/100
+Retry only: 23/30 correct. Stop reasons: {'length': 5, 'stop': 25}
+Reasoning detected on 26 retries. Extra time 38.4 min.
+95% completion goal met
+think | finished 70 -> 94/100 | correct 70 -> 92/100
+Retry only: 22/30 correct. Stop reasons: {'length': 6, 'stop': 24}
+Reasoning detected on 30 retries. Extra time 39.1 min.
+95% completion goal missed
+Same questions, with retries. No new training or changes to chat.

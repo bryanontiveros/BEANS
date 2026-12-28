@@ -1,0 +1,201 @@
+mode,group,question,correct_answer,first_finished,first_answer,first_correct,first_seconds,retry_finished,retry_answer,retry_correct,retry_tokens,retry_seconds
+fast,Math,Remainder when 35 squared is divided by 7?,0,yes,0,yes,12.01,,,,,
+think,Math,Remainder when 35 squared is divided by 7?,0,yes,0,yes,11.04,,,,,
+think,Instructions,Give only the text inside brackets in abc[Garden]xyz,Garden,no,,no,50.46,no,,no,4096,108.82
+fast,Instructions,Give only the text inside brackets in abc[Garden]xyz,Garden,no,,no,50.62,no,,no,4096,106.08
+fast,Instructions,Remove vowels AEIOUaeiou from Garden. Preserve case.,Grdn,no,,no,50.92,yes,Grdn,yes,2273,56.86
+think,Instructions,Remove vowels AEIOUaeiou from Garden. Preserve case.,Grdn,no,,no,50.97,yes,Grdn,yes,2273,56.95
+think,Logic,Bits A and B differ. B and C match. C is 0. A?,1,yes,1,yes,2.22,,,,,
+fast,Logic,Bits A and B differ. B and C match. C is 0. A?,1,yes,1,yes,2.11,,,,,
+fast,Math,Two prices total 118 cents and differ by 100 cents. Smaller price in cents?,9,yes,9,yes,16.61,,,,,
+think,Math,Two prices total 118 cents and differ by 100 cents. Smaller price in cents?,9,yes,9,yes,13.45,,,,,
+think,Instructions,Uppercase only the last letter of garden,gardeN,no,,no,50.93,yes,gardenN,no,3756,97.18
+fast,Instructions,Uppercase only the last letter of garden,gardeN,no,,no,51.34,yes,gardenN,no,3756,96.83
+fast,Logic,You pass the runner in place 9. No other changes. Your new place?,9,yes,9,yes,27.17,,,,,
+think,Logic,You pass the runner in place 9. No other changes. Your new place?,9,yes,9,yes,27.12,,,,,
+think,Python,Exact Python 3 output of print(sum(k*k for k in range(7) if k%2)),35,no,,no,51.48,no,,no,4096,106.17
+fast,Python,Exact Python 3 output of print(sum(k*k for k in range(7) if k%2)),35,yes,56,no,10.89,,,,,
+fast,Math,Two prices total 122 cents and differ by 100 cents. Smaller price in cents?,11,yes,11,yes,15.3,,,,,
+think,Math,Two prices total 122 cents and differ by 100 cents. Smaller price in cents?,11,yes,11,yes,15.14,,,,,
+think,Python,Exact Python 3 output of print('Orbit'[::-1]),tibrO,no,,no,50.85,yes,tibrO,yes,2276,57.1
+fast,Python,Exact Python 3 output of print('Orbit'[::-1]),tibrO,no,,no,50.75,yes,tibrO,yes,2276,56.68
+fast,Instructions,Remove vowels AEIOUaeiou from BriDge. Preserve case.,BrDg,yes,BrDg,yes,37.25,,,,,
+think,Instructions,Remove vowels AEIOUaeiou from BriDge. Preserve case.,BrDg,yes,BrDg,yes,37.17,,,,,
+think,Everyday,Work 08:15 to 16:45 with 17 unpaid minutes. Paid minutes?,493,yes,493,yes,7.05,,,,,
+fast,Everyday,Work 08:15 to 16:45 with 17 unpaid minutes. Paid minutes?,493,yes,493,yes,6.91,,,,,
+fast,Python,Exact Python 3 output of print(sum(k*k for k in range(13) if k%2)),286,yes,286,yes,20.18,,,,,
+think,Python,Exact Python 3 output of print(sum(k*k for k in range(13) if k%2)),286,yes,286,yes,19.96,,,,,
+think,Math,Two prices total 110 cents and differ by 100 cents. Smaller price in cents?,5,yes,5,yes,17.66,,,,,
+fast,Math,Two prices total 110 cents and differ by 100 cents. Smaller price in cents?,5,yes,5,yes,17.58,,,,,
+fast,Logic,"Facing north, turn right 90 degrees 16 times. Final compass direction in English?",north,yes,north,yes,51.17,,,,,
+think,Logic,"Facing north, turn right 90 degrees 16 times. Final compass direction in English?",north,yes,north,yes,51.07,,,,,
+think,Python,"Exact Python 3 output of print(sum(range(23,1,-3)))",100,no,,no,51.46,yes,100,yes,3500,89.63
+fast,Python,"Exact Python 3 output of print(sum(range(23,1,-3)))",100,no,,no,51.19,yes,100,yes,3500,89.79
+fast,Math,"Mean of 4 numbers is 11. Three are 2, 9, 8. Fourth?",25,yes,25,yes,10.31,,,,,
+think,Math,"Mean of 4 numbers is 11. Three are 2, 9, 8. Fourth?",25,yes,25,yes,10.24,,,,,
+think,Python,Exact Python 3 output of print(0 or 35 and 13),13,no,,no,51.3,no,,no,4096,106.26
+fast,Python,Exact Python 3 output of print(0 or 35 and 13),13,no,,no,48.43,no,,no,4096,106.65
+fast,Everyday,7 people split a bill of 84 dollars plus one fee of 14 dollars. Dollars each?,14,yes,14,yes,9.14,,,,,
+think,Everyday,7 people split a bill of 84 dollars plus one fee of 14 dollars. Dollars each?,14,yes,14,yes,8.94,,,,,
+think,Instructions,Keep only digits in A013b35Z. Keep leading zeros.,01335,no,,no,48.27,yes,01335,yes,2509,63.02
+fast,Instructions,Keep only digits in A013b35Z. Keep leading zeros.,01335,no,,no,49.29,yes,01335,yes,2702,68.12
+fast,Logic,All BriDge members wear hats. Kim wears a hat. Must Kim be a BriDge member? YES or NO.,NO,yes,NO,yes,22.26,,,,,
+think,Logic,All BriDge members wear hats. Kim wears a hat. Must Kim be a BriDge member? YES or NO.,NO,yes,NO,yes,22.01,,,,,
+think,Math,29 times 11 minus 19?,300,yes,300,yes,8.92,,,,,
+fast,Math,29 times 11 minus 19?,300,yes,300,yes,8.71,,,,,
+fast,Python,Exact Python 3 output of print(0 or 17 and 7),7,yes,7,yes,35.71,,,,,
+think,Python,Exact Python 3 output of print(0 or 17 and 7),7,yes,7,yes,35.62,,,,,
+think,Python,"Exact Python 3 output of print(sum(range(17,1,-3)))",57,yes,57,yes,41.08,,,,,
+fast,Python,"Exact Python 3 output of print(sum(range(17,1,-3)))",57,yes,57,yes,41.08,,,,,
+fast,Logic,"Facing north, turn right 90 degrees 10 times. Final compass direction in English?",south,yes,south,yes,46.44,,,,,
+think,Logic,"Facing north, turn right 90 degrees 10 times. Final compass direction in English?",south,yes,south,yes,46.43,,,,,
+think,Instructions,Uppercase only the last letter of lantern,lanterN,yes,lanterN,yes,34.86,,,,,
+fast,Instructions,Uppercase only the last letter of lantern,lanterN,yes,lanterN,yes,34.78,,,,,
+fast,Math,"Mean of 4 numbers is 9. Three are 2, 9, 8. Fourth?",17,yes,17,yes,10.73,,,,,
+think,Math,"Mean of 4 numbers is 9. Three are 2, 9, 8. Fourth?",17,yes,17,yes,10.6,,,,,
+think,Everyday,Print 5 separate 11-page reports double-sided. Each starts on a fresh sheet. Total sheets?,30,yes,30,yes,11.49,,,,,
+fast,Everyday,Print 5 separate 11-page reports double-sided. Each starts on a fresh sheet. Total sheets?,30,yes,30,yes,11.38,,,,,
+fast,Instructions,Give reversed initials of Green BriDge Sky in uppercase without spaces.,SBG,no,,no,48.44,yes,SBG,yes,2871,72.78
+think,Instructions,Give reversed initials of Green BriDge Sky in uppercase without spaces.,SBG,no,,no,48.31,yes,SBG,yes,2871,72.77
+think,Math,35 times 13 minus 19?,436,yes,436,yes,5.62,,,,,
+fast,Math,35 times 13 minus 19?,436,yes,436,yes,5.5,,,,,
+fast,Python,"Exact Python 3 output of print(sum(range(35,1,-3)))",222,no,,no,48.41,yes,222,yes,2296,57.46
+think,Python,"Exact Python 3 output of print(sum(range(35,1,-3)))",222,no,,no,48.31,yes,222,yes,2296,57.4
+think,Math,Two prices total 114 cents and differ by 100 cents. Smaller price in cents?,7,yes,7,yes,17.89,,,,,
+fast,Math,Two prices total 114 cents and differ by 100 cents. Smaller price in cents?,7,yes,7,yes,17.78,,,,,
+fast,Math,"Mean of 4 numbers is 7. Three are 2, 9, 8. Fourth?",9,yes,9,yes,8.43,,,,,
+think,Math,"Mean of 4 numbers is 7. Three are 2, 9, 8. Fourth?",9,yes,9,yes,8.3,,,,,
+think,Instructions,Give reversed initials of Green Lantern Sky in uppercase without spaces.,SLG,yes,SLG,yes,17.67,,,,,
+fast,Instructions,Give reversed initials of Green Lantern Sky in uppercase without spaces.,SLG,yes,SLG,yes,17.61,,,,,
+fast,Logic,You pass the runner in place 11. No other changes. Your new place?,11,yes,11,yes,19.25,,,,,
+think,Logic,You pass the runner in place 11. No other changes. Your new place?,11,yes,11,yes,19.12,,,,,
+think,Math,"How many multiples of 3 or 5, but not both, from 1 through 35?",14,yes,14,yes,20.81,,,,,
+fast,Math,"How many multiples of 3 or 5, but not both, from 1 through 35?",14,yes,14,yes,20.67,,,,,
+fast,Logic,You pass the runner in place 7. No other changes. Your new place?,7,yes,7,yes,26.26,,,,,
+think,Logic,You pass the runner in place 7. No other changes. Your new place?,7,yes,7,yes,26.12,,,,,
+think,Instructions,Give only the text inside brackets in abc[Lantern]xyz,Lantern,no,,no,48.45,no,,no,4096,107.02
+fast,Instructions,Give only the text inside brackets in abc[Lantern]xyz,Lantern,no,,no,48.29,no,,no,4096,106.6
+fast,Math,Remainder when 17 squared is divided by 7?,2,yes,2,yes,12.27,,,,,
+think,Math,Remainder when 17 squared is divided by 7?,2,yes,2,yes,12.22,,,,,
+think,Everyday,3 clubs each need 23 hats. Packs of 6 cannot be shared. Total packs needed?,12,yes,12,yes,10.36,,,,,
+fast,Everyday,3 clubs each need 23 hats. Packs of 6 cannot be shared. Total packs needed?,12,yes,12,yes,10.23,,,,,
+fast,Logic,"Facing north, turn right 90 degrees 13 times. Final compass direction in English?",east,no,,no,48.47,yes,east,yes,2052,51.15
+think,Logic,"Facing north, turn right 90 degrees 13 times. Final compass direction in English?",east,no,,no,48.46,yes,east,yes,2052,51.08
+think,Python,Exact Python 3 output of print('Lantern'[::-1]),nretnaL,no,,no,48.52,yes,nretnaL,yes,3775,97.6
+fast,Python,Exact Python 3 output of print('Lantern'[::-1]),nretnaL,no,,no,48.81,yes,nretnaL,yes,3775,97.5
+fast,Everyday,Print 6 separate 13-page reports double-sided. Each starts on a fresh sheet. Total sheets?,42,yes,42,yes,25.07,,,,,
+think,Everyday,Print 6 separate 13-page reports double-sided. Each starts on a fresh sheet. Total sheets?,42,yes,42,yes,24.98,,,,,
+think,Math,"How many multiples of 3 or 5, but not both, from 1 through 17?",6,yes,6,yes,20.71,,,,,
+fast,Math,"How many multiples of 3 or 5, but not both, from 1 through 17?",6,yes,6,yes,20.6,,,,,
+fast,Python,"Exact Python 3 output of print(sum(range(29,1,-3)))",155,no,,no,48.42,yes,155,yes,2406,60.45
+think,Python,"Exact Python 3 output of print(sum(range(29,1,-3)))",155,no,,no,48.31,yes,155,yes,2290,57.3
+think,Everyday,9 people split a bill of 108 dollars plus one fee of 18 dollars. Dollars each?,14,yes,14,yes,6.83,,,,,
+fast,Everyday,9 people split a bill of 108 dollars plus one fee of 18 dollars. Dollars each?,14,yes,14,yes,6.64,,,,,
+fast,Python,Exact Python 3 output of print('Orbit'[1::2]),ri,yes,ri,yes,35.07,,,,,
+think,Python,Exact Python 3 output of print('Orbit'[1::2]),ri,yes,ri,yes,35.02,,,,,
+think,Instructions,Give reversed initials of Green Orbit Sky in uppercase without spaces.,SOG,yes,SOG,yes,16.38,,,,,
+fast,Instructions,Give reversed initials of Green Orbit Sky in uppercase without spaces.,SOG,yes,SOG,yes,16.29,,,,,
+fast,Math,23 times 9 minus 19?,188,yes,188,yes,5.67,,,,,
+think,Math,23 times 9 minus 19?,188,yes,188,yes,5.56,,,,,
+think,Instructions,Give only the text inside brackets in abc[BriDge]xyz,BriDge,no,,no,48.68,yes,BriDge,yes,3872,100.27
+fast,Instructions,Give only the text inside brackets in abc[BriDge]xyz,BriDge,no,,no,48.61,yes,BriDge,yes,3872,100.65
+fast,Everyday,2 clubs each need 17 hats. Packs of 6 cannot be shared. Total packs needed?,6,yes,6,yes,8.21,,,,,
+think,Everyday,2 clubs each need 17 hats. Packs of 6 cannot be shared. Total packs needed?,6,yes,6,yes,8.09,,,,,
+think,Everyday,A bus leaves at 07:05 then every 9 minutes. First at or after 08:00 in HH:MM?,08:08,yes,08:08,yes,36.25,,,,,
+fast,Everyday,A bus leaves at 07:05 then every 9 minutes. First at or after 08:00 in HH:MM?,08:08,yes,08:08,yes,36.27,,,,,
+fast,Logic,All Garden members wear hats. Kim wears a hat. Must Kim be a Garden member? YES or NO.,NO,yes,NO,yes,15.35,,,,,
+think,Logic,All Garden members wear hats. Kim wears a hat. Must Kim be a Garden member? YES or NO.,NO,yes,NO,yes,15.23,,,,,
+think,Instructions,Give only the text inside brackets in abc[Orbit]xyz,Orbit,no,,no,48.67,yes,Orbit,yes,2922,74.58
+fast,Instructions,Give only the text inside brackets in abc[Orbit]xyz,Orbit,no,,no,48.53,yes,Orbit,yes,2922,74.58
+fast,Math,17 times 7 minus 19?,100,yes,100,yes,8.29,,,,,
+think,Math,17 times 7 minus 19?,100,yes,100,yes,8.18,,,,,
+think,Python,Exact Python 3 output of print('BriDge'[::-1]),egDirB,no,,no,48.67,yes,egDirB,yes,2199,55.23
+fast,Python,Exact Python 3 output of print('BriDge'[::-1]),egDirB,no,,no,48.62,yes,egDirB,yes,2199,55.29
+fast,Everyday,A bus leaves at 07:05 then every 7 minutes. First at or after 08:00 in HH:MM?,08:01,yes,08:01,yes,38.84,,,,,
+think,Everyday,A bus leaves at 07:05 then every 7 minutes. First at or after 08:00 in HH:MM?,08:01,yes,08:01,yes,38.74,,,,,
+think,Logic,Bits A and B differ. B and C differ. C is 1. A?,1,yes,1,yes,11.12,,,,,
+fast,Logic,Bits A and B differ. B and C differ. C is 1. A?,1,yes,1,yes,10.92,,,,,
+fast,Everyday,4 clubs each need 29 hats. Packs of 6 cannot be shared. Total packs needed?,20,yes,20,yes,16.92,,,,,
+think,Everyday,4 clubs each need 29 hats. Packs of 6 cannot be shared. Total packs needed?,20,yes,20,yes,16.89,,,,,
+think,Instructions,Give reversed initials of Green Garden Sky in uppercase without spaces.,SGG,no,,no,48.67,yes,SGG,yes,3116,79.88
+fast,Instructions,Give reversed initials of Green Garden Sky in uppercase without spaces.,SGG,no,,no,48.62,yes,SGG,yes,3116,79.91
+fast,Instructions,Remove vowels AEIOUaeiou from Orbit. Preserve case.,rbt,yes,rbt,yes,34.66,,,,,
+think,Instructions,Remove vowels AEIOUaeiou from Orbit. Preserve case.,rbt,yes,rbt,yes,34.58,,,,,
+think,Python,Exact Python 3 output of print('Lantern'[1::2]),atr,no,,no,48.68,yes,atr,yes,2328,58.7
+fast,Python,Exact Python 3 output of print('Lantern'[1::2]),atr,no,,no,48.63,yes,atr,yes,2328,58.6
+fast,Everyday,A bus leaves at 07:05 then every 13 minutes. First at or after 08:00 in HH:MM?,08:10,yes,08:10,yes,36.43,,,,,
+think,Everyday,A bus leaves at 07:05 then every 13 minutes. First at or after 08:00 in HH:MM?,08:10,yes,08:10,yes,37.39,,,,,
+think,Instructions,Keep only digits in A09b23Z. Keep leading zeros.,0923,no,,no,48.74,yes,0923,yes,3359,86.54
+fast,Instructions,Keep only digits in A09b23Z. Keep leading zeros.,0923,no,,no,48.68,yes,0923,yes,3463,89.51
+fast,Logic,All Orbit members wear hats. Kim wears a hat. Must Kim be a Orbit member? YES or NO.,NO,yes,NO,yes,18.69,,,,,
+think,Logic,All Orbit members wear hats. Kim wears a hat. Must Kim be a Orbit member? YES or NO.,NO,yes,NO,yes,18.55,,,,,
+think,Math,"How many multiples of 3 or 5, but not both, from 1 through 23?",9,yes,9,yes,20.51,,,,,
+fast,Math,"How many multiples of 3 or 5, but not both, from 1 through 23?",9,yes,9,yes,20.38,,,,,
+fast,Logic,Bits A and B differ. B and C match. C is 1. A?,0,yes,0,yes,2.19,,,,,
+think,Logic,Bits A and B differ. B and C match. C is 1. A?,0,yes,0,yes,2.05,,,,,
+think,Instructions,Keep only digits in A011b29Z. Keep leading zeros.,01129,no,,no,48.66,yes,01129,yes,2758,70.25
+fast,Instructions,Keep only digits in A011b29Z. Keep leading zeros.,01129,no,,no,48.61,yes,01129,yes,2758,70.19
+fast,Logic,Bits A and B differ. B and C differ. C is 0. A?,0,yes,0,yes,10.47,,,,,
+think,Logic,Bits A and B differ. B and C differ. C is 0. A?,0,yes,0,yes,10.3,,,,,
+think,Everyday,Print 3 separate 7-page reports double-sided. Each starts on a fresh sheet. Total sheets?,12,yes,12,yes,46.66,,,,,
+fast,Everyday,Print 3 separate 7-page reports double-sided. Each starts on a fresh sheet. Total sheets?,12,no,,no,48.64,yes,12,yes,1968,49.25
+fast,Logic,Today is Monday. Weekday 23 days later?,Wednesday,yes,Wednesday,yes,14.47,,,,,
+think,Logic,Today is Monday. Weekday 23 days later?,Wednesday,yes,Wednesday,yes,14.27,,,,,
+think,Everyday,Print 4 separate 9-page reports double-sided. Each starts on a fresh sheet. Total sheets?,20,no,,no,48.69,yes,20,yes,3026,77.51
+fast,Everyday,Print 4 separate 9-page reports double-sided. Each starts on a fresh sheet. Total sheets?,20,no,,no,48.63,yes,20,yes,2710,69.07
+fast,Instructions,Remove vowels AEIOUaeiou from Lantern. Preserve case.,Lntrn,no,,no,48.75,yes,Ltnrn,no,3298,84.94
+think,Instructions,Remove vowels AEIOUaeiou from Lantern. Preserve case.,Lntrn,no,,no,48.51,yes,Ltnrn,no,2384,60.76
+think,Math,Remainder when 29 squared is divided by 7?,1,yes,1,yes,7.84,,,,,
+fast,Math,Remainder when 29 squared is divided by 7?,1,yes,1,yes,7.67,,,,,
+fast,Logic,Today is Monday. Weekday 17 days later?,Thursday,yes,Thursday,yes,13.02,,,,,
+think,Logic,Today is Monday. Weekday 17 days later?,Thursday,yes,Thursday,yes,12.93,,,,,
+think,Python,Exact Python 3 output of print(sum(k*k for k in range(11) if k%2)),165,yes,165,yes,26.09,,,,,
+fast,Python,Exact Python 3 output of print(sum(k*k for k in range(11) if k%2)),165,yes,165,yes,25.97,,,,,
+fast,Everyday,Work 08:15 to 16:45 with 29 unpaid minutes. Paid minutes?,481,yes,481,yes,11.42,,,,,
+think,Everyday,Work 08:15 to 16:45 with 29 unpaid minutes. Paid minutes?,481,yes,481,yes,11.3,,,,,
+think,Python,Exact Python 3 output of print(0 or 23 and 9),9,no,,no,48.67,yes,9,yes,2241,56.47
+fast,Python,Exact Python 3 output of print(0 or 23 and 9),9,no,,no,48.59,yes,9,yes,2241,56.22
+fast,Math,"How many multiples of 3 or 5, but not both, from 1 through 29?",12,yes,12,yes,19.88,,,,,
+think,Math,"How many multiples of 3 or 5, but not both, from 1 through 29?",12,yes,12,yes,19.8,,,,,
+think,Python,Exact Python 3 output of print(sum(k*k for k in range(9) if k%2)),84,no,,no,48.71,yes,84,yes,3084,78.96
+fast,Python,Exact Python 3 output of print(sum(k*k for k in range(9) if k%2)),84,no,,no,48.65,yes,84,yes,3084,78.96
+fast,Logic,"Facing north, turn right 90 degrees 7 times. Final compass direction in English?",west,yes,west,yes,37.23,,,,,
+think,Logic,"Facing north, turn right 90 degrees 7 times. Final compass direction in English?",west,yes,west,yes,37.05,,,,,
+think,Logic,Today is Monday. Weekday 35 days later?,Monday,yes,Monday,yes,9.84,,,,,
+fast,Logic,Today is Monday. Weekday 35 days later?,Monday,yes,Monday,yes,9.72,,,,,
+fast,Python,Exact Python 3 output of print('Garden'[1::2]),adn,yes,adn,yes,23.67,,,,,
+think,Python,Exact Python 3 output of print('Garden'[1::2]),adn,yes,adn,yes,23.58,,,,,
+think,Logic,Today is Monday. Weekday 29 days later?,Tuesday,yes,Tuesday,yes,16.15,,,,,
+fast,Logic,Today is Monday. Weekday 29 days later?,Tuesday,yes,Tuesday,yes,16.08,,,,,
+fast,Everyday,5 clubs each need 35 hats. Packs of 6 cannot be shared. Total packs needed?,30,yes,30,yes,7.9,,,,,
+think,Everyday,5 clubs each need 35 hats. Packs of 6 cannot be shared. Total packs needed?,30,yes,30,yes,23.0,,,,,
+think,Everyday,Work 08:15 to 16:45 with 35 unpaid minutes. Paid minutes?,475,yes,475,yes,7.83,,,,,
+fast,Everyday,Work 08:15 to 16:45 with 35 unpaid minutes. Paid minutes?,475,yes,475,yes,7.69,,,,,
+fast,Everyday,Work 08:15 to 16:45 with 23 unpaid minutes. Paid minutes?,487,yes,487,yes,6.21,,,,,
+think,Everyday,Work 08:15 to 16:45 with 23 unpaid minutes. Paid minutes?,487,yes,487,yes,6.16,,,,,
+think,Python,Exact Python 3 output of print(0 or 29 and 11),11,yes,11,yes,37.61,,,,,
+fast,Python,Exact Python 3 output of print(0 or 29 and 11),11,yes,11,yes,41.28,,,,,
+fast,Math,"Mean of 4 numbers is 13. Three are 2, 9, 8. Fourth?",33,yes,33,yes,10.57,,,,,
+think,Math,"Mean of 4 numbers is 13. Three are 2, 9, 8. Fourth?",33,yes,33,yes,10.34,,,,,
+think,Everyday,13 people split a bill of 156 dollars plus one fee of 26 dollars. Dollars each?,14,yes,14,yes,10.16,,,,,
+fast,Everyday,13 people split a bill of 156 dollars plus one fee of 26 dollars. Dollars each?,14,yes,14,yes,10.08,,,,,
+fast,Instructions,Uppercase only the last letter of orbit,orbiT,no,,no,48.62,yes,orbiT,yes,2864,72.96
+think,Instructions,Uppercase only the last letter of orbit,orbiT,no,,no,48.58,yes,orbiT,yes,3280,84.28
+think,Everyday,A bus leaves at 07:05 then every 11 minutes. First at or after 08:00 in HH:MM?,08:00,yes,08:00,yes,44.87,,,,,
+fast,Everyday,A bus leaves at 07:05 then every 11 minutes. First at or after 08:00 in HH:MM?,08:00,yes,08:00,yes,34.22,,,,,
+fast,Everyday,11 people split a bill of 132 dollars plus one fee of 22 dollars. Dollars each?,14,yes,14,yes,6.82,,,,,
+think,Everyday,11 people split a bill of 132 dollars plus one fee of 22 dollars. Dollars each?,14,yes,14,yes,6.7,,,,,
+think,Logic,All Lantern members wear hats. Kim wears a hat. Must Kim be a Lantern member? YES or NO.,NO,yes,NO,yes,20.62,,,,,
+fast,Logic,All Lantern members wear hats. Kim wears a hat. Must Kim be a Lantern member? YES or NO.,NO,yes,NO,yes,20.52,,,,,
+fast,Python,Exact Python 3 output of print('BriDge'[1::2]),rDe,no,,no,48.68,yes,rDe,yes,2221,56.66
+think,Python,Exact Python 3 output of print('BriDge'[1::2]),rDe,no,,no,48.64,yes,rDe,yes,2221,55.7
+think,Python,Exact Python 3 output of print('Garden'[::-1]),nedraG,no,,no,48.64,no,,no,4096,106.87
+fast,Python,Exact Python 3 output of print('Garden'[::-1]),nedraG,no,,no,48.85,no,,no,4096,106.95
+fast,Math,Remainder when 23 squared is divided by 7?,4,yes,4,yes,7.97,,,,,
+think,Math,Remainder when 23 squared is divided by 7?,4,yes,4,yes,7.77,,,,,
+think,Logic,You pass the runner in place 13. No other changes. Your new place?,13,yes,13,yes,27.75,,,,,
+fast,Logic,You pass the runner in place 13. No other changes. Your new place?,13,yes,13,yes,27.6,,,,,
+fast,Instructions,Keep only digits in A07b17Z. Keep leading zeros.,0717,no,,no,48.67,yes,0717,yes,2567,64.93
+think,Instructions,Keep only digits in A07b17Z. Keep leading zeros.,0717,no,,no,48.64,yes,0717,yes,2567,64.95
+think,Instructions,Uppercase only the last letter of bridge,bridgE,no,,no,48.67,no,,no,4096,107.01
+fast,Instructions,Uppercase only the last letter of bridge,bridgE,no,,no,48.57,no,,no,4096,108.12
